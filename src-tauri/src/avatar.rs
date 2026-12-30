@@ -67,4 +67,22 @@ mod tests {
         assert!(sniff(b"<svg xmlns='http://www.w3.org/2000/svg'>").is_none());
         assert!(sniff(b"").is_none());
     }
+
+    #[test]
+    fn saves_replaces_and_removes_a_picture() {
+        let home = std::env::temp_dir().join(format!("bori-avatar-{}", std::process::id()));
+        std::env::set_var("BORI_DATA_DIR", &home);
+        save("normal", b"\x89PNG\r\n123").unwrap();
+        save("normal", b"GIF89a456").unwrap();
+        let shown = all();
+        assert!(shown["normal"].starts_with("data:image/gif;base64,"), "the old picture is replaced");
+        assert_eq!(save("normal", b"<svg/>"), Err("format".into()));
+        assert_eq!(save("../x", b"GIF89a"), Err("slot".into()));
+        assert_eq!(save("happy", &vec![0x89; MAX_BYTES + 1]), Err("too_big".into()));
+        assert!(all().contains_key("normal"), "a refused file does not remove the current one");
+        remove("normal");
+        assert!(all().is_empty());
+        std::env::remove_var("BORI_DATA_DIR");
+        let _ = fs::remove_dir_all(home);
+    }
 }
