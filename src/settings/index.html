@@ -1,0 +1,60 @@
+<!doctype html>
+<meta charset="utf-8">
+<title>Bori Fortune</title>
+<link rel="stylesheet" href="../font.css">
+<link rel="stylesheet" href="settings.css">
+<h1 data-t="title"></h1>
+
+<section>
+  <h2 data-t="general"></h2>
+  <label><span data-t="language"></span>
+    <select id="language"><option value="" data-t="auto"></option><option value="ko">한국어</option><option value="en">English</option></select></label>
+  <label><span data-t="size"></span>
+    <select id="size"><option value="128" data-t="small"></option><option value="160" data-t="medium"></option><option value="220" data-t="large"></option></select></label>
+</section>
+
+<section>
+  <h2 data-t="birthday"></h2>
+  <div class="row">
+    <input id="year" type="number" min="1930" max="2100"><span data-t="year"></span>
+    <input id="month" type="number" min="1" max="12"><span data-t="month"></span>
+    <input id="day" type="number" min="1" max="31"><span data-t="day"></span>
+  </div>
+  <div class="row">
+    <label class="check"><input id="lunar" type="checkbox"><span data-t="lunar"></span></label>
+    <label class="check"><input id="leap" type="checkbox"><span data-t="leap"></span></label>
+    <button id="birth-save" data-t="save"></button><button id="birth-clear" data-t="clear"></button>
+  </div>
+  <p id="birth-msg" role="status"></p>
+</section>
+
+<section>
+  <h2 data-t="avatar"></h2>
+  <p data-t="avatarHelp"></p>
+  <div id="slots"></div>
+  <button id="avatar-reset" data-t="reset"></button>
+  <p id="avatar-msg" role="status"></p>
+</section>
+
+<section>
+  <h2 data-t="ai"></h2>
+  <label><span data-t="ai"></span>
+    <select id="ai"><option value="claude">Claude Code</option><option value="ollama">Ollama</option><option value="off" data-t="aiOff"></option></select></label>
+  <label id="claude-row"><span data-t="model"></span>
+    <select id="claude-model"><option value="haiku">Haiku</option><option value="sonnet">Sonnet</option><option value="opus">Opus</option></select></label>
+  <label id="ollama-row"><span data-t="model"></span><select id="ollama-model"></select></label>
+  <p id="ai-msg"></p>
+  <p id="ai-notice" class="small"></p>
+</section>
+
+<section>
+  <h2 data-t="agent"></h2>
+  <p data-t="agentHelp"></p>
+  <label><span data-t="folder"></span><input id="dir" type="text" spellcheck="false"></label>
+  <p id="hook-state"></p>
+  <details><summary data-t="show"></summary><pre id="preview"></pre></details>
+  <div class="row"><button id="connect" data-t="connect"></button><button id="disconnect" data-t="disconnect"></button></div>
+  <p id="hook-msg" role="status"></p>
+</section>
+<footer><span data-t="home"></span> <button id="insta" type="button">Instagram @zeroline.toon</button></footer>
+<script type="module" src="settings.js"></script>

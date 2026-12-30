@@ -1,0 +1,44 @@
+html, body { margin: 0; height: 100%; overflow: hidden; background: transparent; user-select: none; -webkit-user-select: none; }
+body { font: 13px/1.55 "Gowun Dodum", -apple-system, "Segoe UI", "Apple SD Gothic Neo", "Malgun Gothic", sans-serif; color: #3a2e2a; }
+#pet { position: fixed; left: 50%; bottom: 6px; height: var(--size, 160px); width: var(--size, 160px); transform: translateX(-50%); cursor: grab; }
+#sprite { width: 100%; height: 100%; object-fit: contain; object-position: bottom; transform-origin: 50% 100%; pointer-events: none; }
+#mark { position: absolute; top: 0; right: 0; font: bold 20px/1 sans-serif; color: #d9480f; text-shadow: 0 0 3px #fff, 0 0 3px #fff; pointer-events: none; }
+
+#bubble { position: fixed; left: 50%; transform: translateX(-50%); bottom: calc(var(--size, 160px) + 22px); width: 272px; box-sizing: border-box;
+  max-height: 340px; overflow-y: auto; padding: 14px 14px 12px; background: #fffdf7; border: 2px solid #3a2e2a; border-radius: 14px; }
+#bubble[hidden], #bubble [hidden] { display: none; }
+#text { white-space: pre-wrap; overflow-wrap: anywhere; word-break: keep-all; font-size: 15px; padding-right: 14px; user-select: text; -webkit-user-select: text; }
+p { margin: 8px 0 0; word-break: keep-all; }
+.small { font-size: 12px; color: #7a6a63; word-break: keep-all; }
+#todo { padding: 6px 8px; background: #fdf0c8; border-radius: 8px; }
+button { font: inherit; color: inherit; background: #f7d046; border: 1.5px solid #3a2e2a; border-radius: 8px; padding: 3px 10px; cursor: pointer; }
+#close { position: absolute; top: 6px; right: 6px; border: 0; background: none; padding: 0 4px; font-size: 16px; line-height: 1; }
+#ok { margin-top: 10px; }
+form { display: flex; gap: 6px; margin-top: 10px; }
+input { flex: 1; min-width: 0; font: inherit; border: 1.5px solid #c9b8ae; border-radius: 8px; padding: 3px 8px; background: #fff; color: inherit; }
+#links { display: flex; justify-content: space-between; margin-top: 8px; }
+#links button { background: none; border: 0; padding: 0; font-size: 11px; color: #8a7a73; text-decoration: underline; }
+
+/* motions: all in place */
+#pet[data-state="idle"] #sprite { animation: breathe 3.2s ease-in-out infinite; }
+#pet[data-state="talk"] #sprite { animation: nod .44s ease-in-out infinite; }
+#pet[data-state="think"] #sprite { animation: tilt 2.2s ease-in-out infinite; }
+#pet[data-state="work"] #sprite { animation: tap .28s ease-in-out infinite; }
+#pet[data-state="wait"] #sprite { animation: hop .8s ease-in-out infinite; }
+#pet[data-state="done"] #sprite { animation: jump .9s cubic-bezier(.3,.6,.4,1) 3; }
+#pet[data-state="fail"] #sprite { animation: shrink 2s ease-in-out infinite; }
+#pet[data-state="drag"] #sprite { transform-origin: 50% 0; animation: dangle .6s ease-in-out infinite; }
+#pet[data-state="sleep"] #sprite { animation: breathe 6s ease-in-out infinite; }
+#pet[data-state="think"] #mark::after { content: "…"; animation: blink 1.2s steps(2) infinite; }
+#pet[data-state="wait"] #mark::after { content: "!" attr(data-count); }
+#pet[data-state="sleep"] #mark::after { content: "z z"; color: #6b7aa1; font-size: 14px; animation: blink 3s ease-in-out infinite; }
+@keyframes breathe { 50% { transform: scale(1.015, .975); } }
+@keyframes nod { 50% { transform: translateY(2px) scale(1.02, .98); } }
+@keyframes tilt { 25% { transform: rotate(-4deg); } 75% { transform: rotate(4deg); } }
+@keyframes tap { 50% { transform: translateY(2px) scale(1.012, .988); } }
+@keyframes hop { 35% { transform: translateY(-9%); } 55% { transform: translateY(0) scale(1.04, .95); } }
+@keyframes jump { 15% { transform: scale(1.08, .9); } 50% { transform: translateY(-15%) scale(.96, 1.05); } 80% { transform: scale(1.06, .93); } }
+@keyframes shrink { 50% { transform: scale(.95, .92); } }
+@keyframes dangle { 25% { transform: rotate(-7deg); } 75% { transform: rotate(7deg); } }
+@keyframes blink { 50% { opacity: .2; } }
+@media (prefers-reduced-motion: reduce) { #sprite, #mark::after { animation: none !important; } }

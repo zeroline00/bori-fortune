@@ -1,0 +1,16 @@
+{
+  "name": "bori-fortune",
+  "version": "0.1.0",
+  "description": "A desktop hamster that reads your developer fortune and keeps an eye on your AI agent",
+  "scripts": {
+    "test": "node --test test/*.test.mjs",
+    "dev": "tauri dev",
+    "build": "tauri build"
+  },
+  "license": "MIT",
+  "type": "module",
+  "devDependencies": {
+    "@tauri-apps/cli": "^2.13.1"
+  },
+  "private": true
+}

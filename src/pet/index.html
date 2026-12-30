@@ -1,0 +1,23 @@
+<!doctype html>
+<meta charset="utf-8">
+<title>Bori Fortune</title>
+<link rel="stylesheet" href="../font.css">
+<link rel="stylesheet" href="pet.css">
+<div id="bubble" hidden>
+  <button id="close" type="button">×</button>
+  <div id="text"></div>
+  <p id="reason" class="small" hidden></p>
+  <p id="todo" hidden></p>
+  <p id="fun" class="small" hidden></p>
+  <button id="ok" type="button" hidden></button>
+  <form id="ask" hidden>
+    <input id="question" autocomplete="off" maxlength="2000">
+    <button id="send"></button>
+  </form>
+  <div id="links" hidden><button id="again" type="button"></button><button id="gear" type="button"></button></div>
+</div>
+<div id="pet" data-state="idle">
+  <img id="sprite" alt="" draggable="false">
+  <span id="mark"></span>
+</div>
+<script type="module" src="pet.js"></script>

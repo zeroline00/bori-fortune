@@ -1,0 +1,176 @@
+{
+ "dayName": "names",
+ "stems": [
+  "Gap",
+  "Eul",
+  "Byeong",
+  "Jeong",
+  "Mu",
+  "Gi",
+  "Gyeong",
+  "Sin",
+  "Im",
+  "Gye"
+ ],
+ "branches": [
+  "Rat",
+  "Ox",
+  "Tiger",
+  "Rabbit",
+  "Dragon",
+  "Snake",
+  "Horse",
+  "Goat",
+  "Monkey",
+  "Rooster",
+  "Dog",
+  "Pig"
+ ],
+ "elements": [
+  "Wood",
+  "Fire",
+  "Earth",
+  "Metal",
+  "Water"
+ ],
+ "gods": [
+  "the Companion",
+  "the Rival",
+  "the Maker",
+  "the Rebel",
+  "the Windfall",
+  "the Steady Gain",
+  "the Challenger",
+  "the Keeper",
+  "the Odd Mentor",
+  "the Kind Mentor"
+ ],
+ "reason": "Today is a {day} day, and it brings you {god}.",
+ "reasonPlain": "Today is a {day} day, with {element} energy around.",
+ "word": [
+  [
+   "Your way works today. Still, hear the reviewer out once.",
+   "Good day to dig in alone. Stuck for an hour? Ask.",
+   "A teammate has the same puzzle. Look at it together.",
+   "Stubbornness helps today. Spend it on design, not on names."
+  ],
+  [
+   "Other branches look greener. Finish yours first.",
+   "Requests come from everywhere. Write down the order.",
+   "A shiny new library waves. Just look today.",
+   "Feeling competitive? Run the benchmark after lunch."
+  ],
+  [
+   "Your hands are warm. Build that small thing you wanted.",
+   "Slow goes well today. Try smaller commits.",
+   "A snack makes the bug look smaller. Really.",
+   "Code written for fun reads nicely today."
+  ],
+  [
+   "Ideas are popping. Write them down first.",
+   "An old rule bugs you. It is worth bringing up.",
+   "Words may come out sharp. Reread your review once.",
+   "A clever fix appears. Make it readable for next week's you."
+  ],
+  [
+   "A surprise chance passes by. Check the scope first.",
+   "Wandering pays off. Open another team's docs.",
+   "Everything looks big. Ship the small part first.",
+   "Good day to try a new tool, in a sandbox."
+  ],
+  [
+   "Care pays off. Check that config value once more.",
+   "The usual way is the right way. Use familiar tools.",
+   "An old ticket is waving. A nice day to close it.",
+   "Small cleanups pay back. Delete some unused code."
+  ],
+  [
+   "Work may pile up. Do the worst one in the morning.",
+   "Go at your own pace, and keep the tests.",
+   "A tense one. Learn how to roll back before you ship.",
+   "A tough bug visits. More logs will catch it."
+  ],
+  [
+   "Kept promises score today. Recheck the deadline.",
+   "The process is on your side for once.",
+   "Summing up the meeting suits you today.",
+   "The docs have it. Try reading from the top."
+  ],
+  [
+   "You see a new angle. Reproduce it differently.",
+   "A deep-thinking day. Set a timer for it.",
+   "Nice day to study. Read that saved article.",
+   "A hunch arrives. Confirm it with logs anyway."
+  ],
+  [
+   "A good day to get help. Raise your hand early.",
+   "Lessons stick today. Note what you learned.",
+   "Praise may come your way. Just say thanks.",
+   "Resting is fine today. Drink water and stretch."
+  ]
+ ],
+ "relation": {
+  "same": [
+   "The day feels a lot like you.",
+   "Your own rhythm comes through.",
+   "Familiar work flows easily."
+  ],
+  "chung": [
+   "Plans may wobble once.",
+   "There is some friction. Take a beat.",
+   "A sudden change is fine to ride out."
+  ],
+  "yukhap": [
+   "Things click into place with others.",
+   "Pairing up makes it faster.",
+   "Conversations land well."
+  ],
+  "samhap": [
+   "A group gives you lift.",
+   "Loose ends come together.",
+   "You find people on your side."
+  ],
+  "hyeong": [
+   "Small snags may catch you.",
+   "Watch for typos and stray spaces.",
+   "Keep your words soft."
+  ],
+  "none": [
+   "A calm stretch.",
+   "No big waves today.",
+   "Your usual routine works best."
+  ]
+ },
+ "todo": [
+  "Write one test you have been putting off",
+  "Delete one old TODO comment",
+  "Reread the first paragraph of a README",
+  "Clean up branches you no longer use",
+  "Add one line of 'why' to a commit message",
+  "Make one error message kinder",
+  "Just look at the list of dependency updates",
+  "Leave a kind note on a teammate's PR",
+  "Turn a command you repeat into a script",
+  "Check that a backup actually opens",
+  "Remove one noisy log line",
+  "Rename one variable so it reads well",
+  "Cut today's list down to three things",
+  "Close half of your open tabs",
+  "Drink water and roll your shoulders",
+  "Fix one build warning",
+  "Split one long function in two",
+  "Add a comment to a config file",
+  "Try one failure path by hand",
+  "Write the current status on one issue",
+  "Mute notifications for 25 minutes",
+  "Reread yesterday's code for five minutes",
+  "Learn one new keyboard shortcut",
+  "Skim the code for stray secrets",
+  "Note tomorrow's first task before you leave",
+  "Eat lunch away from your desk",
+  "Thank someone who helped you",
+  "Explain the stuck problem out loud",
+  "Check your free disk space",
+  "Look out of a window for a minute"
+ ]
+}

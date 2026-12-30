@@ -1,0 +1,21 @@
+:root { color-scheme: light dark; }
+body { font: 13px/1.55 "Gowun Dodum", -apple-system, "Segoe UI", "Apple SD Gothic Neo", "Malgun Gothic", sans-serif; margin: 0; padding: 16px 20px 28px; }
+h1 { font-size: 18px; margin: 0 0 8px; }
+h2 { font-size: 13px; margin: 0 0 8px; }
+section { border-top: 1px solid #8884; padding: 14px 0 6px; }
+p { margin: 4px 0 8px; }
+.small { font-size: 11px; opacity: .7; }
+label { display: flex; align-items: center; gap: 10px; margin-bottom: 6px; }
+label > span:first-child { min-width: 110px; }
+label.check > span:first-child { min-width: 0; }
+.row { display: flex; align-items: center; gap: 6px; margin-bottom: 6px; flex-wrap: wrap; }
+input[type="number"] { width: 62px; }
+input[type="text"] { flex: 1; min-width: 0; }
+pre { font-size: 10px; overflow: auto; max-height: 180px; background: #8881; padding: 8px; border-radius: 6px; user-select: text; }
+#slots { display: grid; grid-template-columns: repeat(4, 1fr); gap: 8px; margin-bottom: 8px; }
+.slot { display: flex; flex-direction: column; align-items: center; gap: 4px; border: 1px dashed #8886; border-radius: 8px; padding: 6px; text-align: center; }
+.slot img { width: 72px; height: 72px; object-fit: contain; }
+.slot input { display: none; }
+.slot button { font-size: 11px; }
+footer { border-top: 1px solid #8884; padding-top: 12px; margin-top: 8px; text-align: center; font-size: 12px; }
+footer button { font: inherit; border: 0; background: none; padding: 0; text-decoration: underline; cursor: pointer; color: inherit; }
