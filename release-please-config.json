@@ -1,0 +1,83 @@
+{
+  "$schema": "https://raw.githubusercontent.com/googleapis/release-please/main/schemas/config.json",
+  "bootstrap-sha": "cde9c65e050ed3743c02b1829e151d0ca4ca2ed1",
+  "include-component-in-tag": false,
+  "bump-minor-pre-major": true,
+  "packages": {
+    ".": {
+      "release-type": "node",
+      "draft": true,
+      "force-tag-creation": true,
+      "extra-files": [
+        {
+          "type": "json",
+          "path": "src-tauri/tauri.conf.json",
+          "jsonpath": "$.version"
+        },
+        {
+          "type": "toml",
+          "path": "src-tauri/Cargo.toml",
+          "jsonpath": "$.package.version"
+        },
+        {
+          "type": "toml",
+          "path": "src-tauri/Cargo.lock",
+          "jsonpath": "$.package[?(@.name.value=='bori-fortune')].version"
+        }
+      ]
+    }
+  },
+  "changelog-sections": [
+    {
+      "type": "feat",
+      "section": "Features"
+    },
+    {
+      "type": "fix",
+      "section": "Bug Fixes"
+    },
+    {
+      "type": "perf",
+      "section": "Performance Improvements"
+    },
+    {
+      "type": "revert",
+      "section": "Reverts"
+    },
+    {
+      "type": "docs",
+      "section": "docs",
+      "hidden": true
+    },
+    {
+      "type": "chore",
+      "section": "chore",
+      "hidden": true
+    },
+    {
+      "type": "ci",
+      "section": "ci",
+      "hidden": true
+    },
+    {
+      "type": "test",
+      "section": "test",
+      "hidden": true
+    },
+    {
+      "type": "refactor",
+      "section": "refactor",
+      "hidden": true
+    },
+    {
+      "type": "style",
+      "section": "style",
+      "hidden": true
+    },
+    {
+      "type": "build",
+      "section": "build",
+      "hidden": true
+    }
+  ]
+}
